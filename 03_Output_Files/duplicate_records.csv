@@ -1,2 +1,2 @@
-name,email,city,status
-Arjun,arjun@gmail.com,Hyderabad,Duplicate
+﻿city,email,name,reason
+Hyderabad,ravi@gmail.com,Ravi,Duplicate email in input file

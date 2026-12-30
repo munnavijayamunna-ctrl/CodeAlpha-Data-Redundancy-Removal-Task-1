@@ -1,3 +1,4 @@
-name,email,city,status
-Arjun,arjun@gmail.com,Hyderabad,Unique - Added Successfully
-Priya,priya@gmail.com,Vijayawada,Unique - Added Successfully
+﻿city,created_at,email,id,name
+Hyderabad,2026-12-30T14:00:39.994074+00:00,ravi@gmail.com,4,Ravi
+Vijayawada,2026-12-30T14:00:41.348159+00:00,sita@gmail.com,5,Sita
+Chennai,2026-12-30T14:00:42.46836+00:00,kiran@gmail.com,6,Kiran

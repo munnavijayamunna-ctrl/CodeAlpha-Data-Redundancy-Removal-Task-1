@@ -1,1 +1,2 @@
-name,email,city,status
+﻿city,email,name,reason
+Hyderabad,ravi2@gmail.com,Ravi,Possible duplicate: same name and city

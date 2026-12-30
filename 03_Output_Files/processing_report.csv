@@ -1,5 +1,6 @@
-name,email,city,status
-Arjun,arjun@gmail.com,Hyderabad,Unique - Added Successfully
-Priya,priya@gmail.com,Vijayawada,Unique - Added Successfully
-Arjun,arjun@gmail.com,Hyderabad,Duplicate
-Rahul,,Chennai,Invalid - Missing data
+﻿count,metric
+5,Total Records
+3,Unique Records Inserted
+1,Duplicate Records
+1,Review Required
+0,Invalid Records
