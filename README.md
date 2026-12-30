@@ -132,4 +132,6 @@ This project demonstrates cloud database integration. It is not a publicly hoste
 
 ## 11. Author
 
-Your Name
+**Vijaya Munna**
+
+GitHub: [munnavijayamunna-ctrl](https://github.com/munnavijayamunna-ctrl)
